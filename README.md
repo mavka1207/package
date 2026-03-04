@@ -1,6 +1,6 @@
-# note
+# Package
 
-`note` is a small Flutter package that provides a simple local notes storage layer backed by SQLite (`sqflite`).
+`package` is a small Flutter package that provides a simple local notes storage layer backed by SQLite (`sqflite`).
 
 It includes:
 
